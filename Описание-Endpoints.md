@@ -1,9 +1,15 @@
 1. Книги
+
 GET '/api/books?start=&count&sort=&order= - все книги с пагинацией и сортировкой
+
 GET '/api/books/search?query=&title=&authors=&categories=&start=&pageSize' - поиск книг с пагинацией и сортировкой
+
 GET '/api/books/{id}' - книга по идентификатору ID
+
 POST '/api/books' - добавление новой книги
+
 PUT '/api/books/{id}' - обновление данных о книге с идентификатором ID
+
 DELETE '/api/books/{id}' - удаление книги с идентификатором ID
 
 параметры:
